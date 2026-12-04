@@ -2,6 +2,9 @@
 [![rank](https://make.fun/badge/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91/rongt9161-oss/makefun-micro-one-star-cat/rank.svg)](https://make.fun/bounty/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91)
 [![reward](https://make.fun/badge/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91/rongt9161-oss/makefun-micro-one-star-cat/reward.svg)](https://make.fun/bounty/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91)
 
-# One-Star Review, Written by the Cat
+# One-Star Review, Written by the Cat — entry
 
-Entry for the make.fun bounty [One-Star Review, Written by the Cat](https://make.fun/bounty/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91). `main.py` (Python 3.13, standard library only) writes the entry text to `/output/entry.txt`.
+Entry for the make.fun bounty **"One-Star Review, Written by the Cat"**
+(competition `u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91`).
+
+`main.py` (Python 3.13, stdlib only) writes the entry text to `/output/entry.txt`.
